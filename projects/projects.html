@@ -591,24 +591,31 @@ body {
     <div class="content-container">
         <!-- <p style="padding-left: 15px; font-size: 2rem; margin: 0.2rem;"> Projects</p> -->
     <div class="project-grid">
-      
+
         <div class="project-item" onclick="openProjectPopup('nyt')">
             <img src="https://github.com/user-attachments/assets/87bd1c79-2aa5-41db-aeee-057b62e0e61d"
                 alt="Therasource">
-            <p>3D Article Geo-Archive</p> 
+            <p>3D Article Geo-Archive</p>
             <sub style="align-content: center;">An interactive geotagged partial archive of "Modern Love" articles from the NYT</sub>
         </div>
-        
+
         <div class="project-item" onclick="openProjectPopup('confluence')">
             <img src="https://github.com/user-attachments/assets/362cbdda-f838-4854-ac9f-27b5ac609351"
                 alt="Therasource">
             <p>Confluence Validator</p>
             <sub>Automated page validation system for Atlassian cloud migration</sub>
         </div>
+
         <div class="project-item" onclick="openProjectPopup('trackd')">
             <img src="../assets/trakt.png" alt="Letterboxd-Longest">
             <p>Trackd</p>
             <sub>Social platform for tracking and reviewing comedy sketches, with 5000+ reviews logged</sub>
+        </div>
+
+        <div class="project-item" onclick="openProjectPopup('goodrecs')">
+            <img src="/assets/goodrecs.png" alt="Goodrecs">
+            <p>Goodrecs</p>
+            <sub>Social reading app with an AI librarian</sub>
         </div>
         <div class="project-item" onclick="openProjectPopup('nexus')">
             <img src="../assets/buff2.png" alt="WB Games">
@@ -689,6 +696,34 @@ body {
 
 
 <!-- Individual Project Popups -->
+
+<!-- Goodrecs Popup -->
+<div class="window popup-content project-popup" id="goodrecs-popup" style="display: none;">
+    <div class="title-bar">
+        <div class="title-bar-controls">
+            <button aria-label="Close" onclick="closeProjectPopup('goodrecs-popup')">X</button>
+        </div>
+    </div>
+    <div class="project-content">
+        <h2>Goodrecs</h2>
+        Tech stack: React, TypeScript, Tailwind CSS, Neon Postgres, Prisma, Better Auth, Claude API, Hardcover API, Langfuse
+
+        <img src="/assets/goodrecs.png" style="width: 100%; height: auto;" alt="Goodrecs home page">
+
+        <p>
+            Goodrecs is a social reading app with an AI librarian, built with a team of four for Dartmouth's CS52. Readers rate and review books, follow friends, and run book clubs, while Agatha, the app's AI librarian, learns a reader's taste in a short onboarding conversation and sends personalized picks each week.
+        </p>
+
+        My Contribution
+        <p>
+            I built the social side of the app: reader profiles and following, and a book catalogue searchable by title, author, genre and setting. I also built the "readers also loved" recommendation section shown on book pages.
+        </p>
+        <p>
+            For book clubs, I implemented joining via invite code, pick suggestion and voting, AI-generated discussion prompts, and discussion threads that stay hidden until a reader has read far enough to avoid spoilers, along with saved reading progress.
+        </p>
+
+    </div>
+</div>
 
 <!-- Coming Soon Popup -->
 <div class="window popup-content project-popup" id="soon-popup" style="display: none;">
